@@ -7,6 +7,7 @@
     <language>en-us</language>
     <lastBuildDate>Sat, 28 Nov 2026 19:08:47 +0000</lastBuildDate>
     <atom:link href="https://mslawcollege.org/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
       <title>Academic Session Bulletin &amp; Legal Research Compilation</title>
       <link>https://mslawcollege.org/news/academic-session-bulletin-2026.html</link>
