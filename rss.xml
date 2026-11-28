@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Madhusudan Law College, Cuttack &mdash; Official Gazette</title>
+    <link>https://mslawcollege.org/</link>
+    <description>Academic notices, legal symposium archives, and public dispatches.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 28 Nov 2026 19:08:47 +0000</lastBuildDate>
+    <atom:link href="https://mslawcollege.org/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Academic Session Bulletin &amp; Legal Research Compilation</title>
+      <link>https://mslawcollege.org/news/academic-session-bulletin-2026.html</link>
+      <guid isPermaLink="true">https://mslawcollege.org/news/academic-session-bulletin-2026.html</guid>
+      <pubDate>Sat, 28 Nov 2026 19:08:47 +0000</pubDate>
+      <description>Official archival release from Madhusudan Law College Office of Academic Records.</description>
+    </item>
+  </channel>
+</rss>
