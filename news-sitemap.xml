@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-    <url>
+      <url>
+    <loc>https://mslawcollege.org/news/media-digest-20261201-zqe6sq.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Meridian Legal Studies</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:24:03Z</news:publication_date>
+      <news:title>Public Archival &amp; Legal Media Digest — December 01, 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://mslawcollege.org/news/media-digest-20261130-jmi1ld.html</loc>
     <news:news>
       <news:publication>
